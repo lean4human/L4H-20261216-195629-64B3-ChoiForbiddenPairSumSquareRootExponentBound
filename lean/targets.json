@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-195629-64B3-ChoiForbiddenPairSumSquareRootExponentBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "e601173bd40705326aad08acee19400c7f2938aca9eaf3eeed171a0d11a19bf0",
+      "source": {
+        "revision": "6a151a56eae837ecda8d69b7474ed3e652d51e44",
+        "path": "README.md",
+        "sha256": "6093421e8e8f48ffc310afcafa4ee38b55c795c8bb27debe31596f7934786130",
+        "authors": [
+          "S. L. G. Choi"
+        ],
+        "locator": "Section 9, printed page 130 (PDF page 14), the paragraph beginning “In Choi’s paper the following interesting problem is raised” and the following sentence stating Choi’s conjecture.",
+        "prior_credit": "S. L. G. Choi proposed the conjecture. Paul Erdős reports it and credits Choi with the earlier upper bound of order the three-quarters power. Baltz, Schoen and Srivastav give a partial improvement for the half-open interval formulation."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is Choi’s conjectured upper bound true?\n\n$$\n\\forall \\varepsilon>0\\ \\exists N\\in\\mathbb{Z}_{>0}\\ \\forall n\\in\\mathbb{Z}_{>0},\\quad n\\ge N\\ \\Longrightarrow\\ f(n)<n^{1/2+\\varepsilon}.\n$$",
+          "title": "Choi’s square-root exponent conjecture for forbidden pair sums (Erdős Problem 788)",
+          "value": "Makes the quantifier order explicit. At each sufficiently large interval scale, one choice of forbidden set must bound the combined size of that set and every subset that avoids it in sums of distinct pairs."
+        },
+        "zh": {
+          "statement": "Choi 猜想的下列上界是否成立？\n\n$$\n\\forall \\varepsilon>0\\ \\exists N\\in\\mathbb{Z}_{>0}\\ \\forall n\\in\\mathbb{Z}_{>0},\\quad n\\ge N\\ \\Longrightarrow\\ f(n)<n^{1/2+\\varepsilon}.\n$$",
+          "title": "Choi 关于避开两两和禁集的平方根指数猜想（埃尔德什第 788 题）",
+          "value": "明确量词顺序。对于每个充分大的区间尺度，须选定一个禁集，使其与每个两两异项之和避开该禁集的容许子集的基数之和都满足上界。"
+        }
+      }
+    }
+  }
 }
